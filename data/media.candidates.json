@@ -55,6 +55,34 @@
    }
   },
   {
+   "id": "8madrid",
+   "name": "8madrid",
+   "domains": [
+    "8madrid.tv"
+   ],
+   "type": "Televisión",
+   "scope": "Nacional",
+   "founded": null,
+   "group": null,
+   "feeds": [
+    "https://8madrid.tv/feed/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q3329957",
+    "kinds": [
+     "canal de televisión"
+    ],
+    "kinds_qids": [
+     "Q2001305"
+    ],
+    "hq": "Madrid",
+    "hq_qid": "Q2807",
+    "source": "https://www.wikidata.org/wiki/Q3329957",
+    "retrieved": "2026-12-07"
+   }
+  },
+  {
    "id": "actualidad-de-la-universidad-ceu-cardenal-herrera",
    "name": "Actualidad de la Universidad CEU Cardenal Herrera",
    "domains": [
@@ -111,6 +139,56 @@
    "id": "axn",
    "name": "AXN",
    "domains": [
+    "axn.es"
+   ],
+   "type": "Televisión",
+   "scope": "Nacional",
+   "founded": null,
+   "group": null,
+   "publisher": "Sony Pictures",
+   "owner_source": "https://www.wikidata.org/wiki/Q2373376",
+   "feeds": [
+    "https://www.axn.es/feed"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q2373376",
+    "kinds": [
+     "canal de televisión"
+    ],
+    "kinds_qids": [
+     "Q2001305"
+    ],
+    "owners": [
+     "Sony Pictures"
+    ],
+    "owners_qids": [
+     "Q822314"
+    ],
+    "source": "https://www.wikidata.org/wiki/Q2373376",
+    "retrieved": "2026-12-07",
+    "owner_parents": [
+     {
+      "qid": "Q822314",
+      "label": "Sony Pictures",
+      "kinds_qids": [
+       "Q658255",
+       "Q1762059"
+      ],
+      "owned_by": [
+       "Sony"
+      ],
+      "owned_by_qids": [
+       "Q41187"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "axn-q16148079",
+   "name": "AXN",
+   "domains": [
     "axn.pt"
    ],
    "type": "Televisión",
@@ -139,7 +217,7 @@
     ],
     "founded": 2004,
     "source": "https://www.wikidata.org/wiki/Q16148079",
-    "retrieved": "2026-11-21",
+    "retrieved": "2026-12-07",
     "owner_parents": [
      {
       "qid": "Q652390",
@@ -323,92 +401,6 @@
     "hq_qid": "Q10400",
     "source": "https://www.wikidata.org/wiki/Q8261503",
     "retrieved": "2026-11-21"
-   }
-  },
-  {
-   "id": "cuac-fm",
-   "name": "Cuac FM",
-   "domains": [
-    "cuacfm.org"
-   ],
-   "type": "Radio",
-   "scope": "Nacional",
-   "founded": null,
-   "group": null,
-   "feeds": [
-    "https://cuacfm.org/feed/"
-   ],
-   "evidence": [],
-   "facts": {
-    "qid": "Q3324575",
-    "languages": [
-     "gallego"
-    ],
-    "languages_qids": [
-     "Q9307"
-    ],
-    "kinds": [
-     "emisora de radio"
-    ],
-    "kinds_qids": [
-     "Q14350"
-    ],
-    "source": "https://www.wikidata.org/wiki/Q3324575",
-    "retrieved": "2026-11-21"
-   }
-  },
-  {
-   "id": "divinity",
-   "name": "Divinity",
-   "domains": [
-    "divinity.es"
-   ],
-   "type": "Televisión",
-   "scope": "Nacional",
-   "founded": 2011,
-   "group": null,
-   "publisher": "MFE - MediaForEurope",
-   "owner_source": "https://www.wikidata.org/wiki/Q3032306",
-   "feeds": [
-    "https://www.divinity.es/rss.xml"
-   ],
-   "evidence": [],
-   "facts": {
-    "qid": "Q3032306",
-    "kinds": [
-     "canal de televisión temático"
-    ],
-    "kinds_qids": [
-     "Q561068"
-    ],
-    "owners": [
-     "MFE - MediaForEurope"
-    ],
-    "owners_qids": [
-     "Q3777384"
-    ],
-    "hq": "Madrid",
-    "hq_qid": "Q2807",
-    "founded": 2011,
-    "source": "https://www.wikidata.org/wiki/Q3032306",
-    "retrieved": "2026-11-21",
-    "owner_parents": [
-     {
-      "qid": "Q3777384",
-      "label": "MFE - MediaForEurope",
-      "kinds_qids": [
-       "Q4830453",
-       "Q6881511",
-       "Q43229"
-      ],
-      "owned_by": [
-       "Fininvest"
-      ],
-      "owned_by_qids": [
-       "Q1417245"
-      ]
-     }
-    ]
    }
   },
   {
@@ -843,6 +835,112 @@
    }
   },
   {
+   "id": "maig",
+   "name": "Maig",
+   "domains": [
+    "maig.cat"
+   ],
+   "type": "Revista",
+   "scope": "Regional",
+   "region": "Cataluña",
+   "founded": 2014,
+   "group": null,
+   "publisher": "Juventud Comunista de Cataluña",
+   "owner_source": "https://www.wikidata.org/wiki/Q141659211",
+   "feeds": [
+    "https://www.maig.cat/feed/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q141659211",
+    "languages": [
+     "catalán"
+    ],
+    "languages_qids": [
+     "Q7026"
+    ],
+    "kinds": [
+     "revista",
+     "periódico"
+    ],
+    "kinds_qids": [
+     "Q41298",
+     "Q11032"
+    ],
+    "owners": [
+     "Juventud Comunista de Cataluña"
+    ],
+    "owners_qids": [
+     "Q5154549"
+    ],
+    "founded": 2014,
+    "source": "https://www.wikidata.org/wiki/Q141659211",
+    "retrieved": "2026-12-07",
+    "owner_parents": [
+     {
+      "qid": "Q5154549",
+      "label": "Juventud Comunista de Cataluña",
+      "kinds_qids": [
+       "Q2493450"
+      ],
+      "owned_by": [],
+      "owned_by_qids": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "megastar-fm",
+   "name": "MegaStar FM",
+   "domains": [
+    "megastar.fm"
+   ],
+   "type": "Radio",
+   "scope": "Nacional",
+   "founded": 13,
+   "group": null,
+   "publisher": "Ábside Media",
+   "owner_source": "https://www.wikidata.org/wiki/Q26237607",
+   "feeds": [
+    "https://www.megastar.fm/rss/home.xml"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q26237607",
+    "kinds": [
+     "emisora de radio"
+    ],
+    "kinds_qids": [
+     "Q14350"
+    ],
+    "owners": [
+     "Ábside Media"
+    ],
+    "owners_qids": [
+     "Q113005111"
+    ],
+    "founded": 13,
+    "source": "https://www.wikidata.org/wiki/Q26237607",
+    "retrieved": "2026-12-07",
+    "owner_parents": [
+     {
+      "qid": "Q113005111",
+      "label": "Ábside Media",
+      "kinds_qids": [
+       "Q4830453",
+       "Q6881511"
+      ],
+      "owned_by": [
+       "Conferencia Episcopal Española"
+      ],
+      "owned_by_qids": [
+       "Q1518168"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "id": "neox",
    "name": "Neox",
    "domains": [
@@ -1143,6 +1241,61 @@
    }
   },
   {
+   "id": "realitat",
+   "name": "realitat*",
+   "domains": [
+    "realitat.cat"
+   ],
+   "type": "Revista",
+   "scope": "Nacional",
+   "founded": 2014,
+   "group": null,
+   "publisher": "Comunistas de Cataluña",
+   "owner_source": "https://www.wikidata.org/wiki/Q141657665",
+   "feeds": [
+    "https://www.realitat.cat/feed/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q141657665",
+    "languages": [
+     "catalán"
+    ],
+    "languages_qids": [
+     "Q7026"
+    ],
+    "kinds": [
+     "revista",
+     "periódico semanal"
+    ],
+    "kinds_qids": [
+     "Q41298",
+     "Q2305295"
+    ],
+    "owners": [
+     "Comunistas de Cataluña"
+    ],
+    "owners_qids": [
+     "Q19833223"
+    ],
+    "founded": 2014,
+    "source": "https://www.wikidata.org/wiki/Q141657665",
+    "retrieved": "2026-12-07",
+    "owner_parents": [
+     {
+      "qid": "Q19833223",
+      "label": "Comunistas de Cataluña",
+      "kinds_qids": [
+       "Q25768329",
+       "Q233591"
+      ],
+      "owned_by": [],
+      "owned_by_qids": []
+     }
+    ]
+   }
+  },
+  {
    "id": "rock-fm",
    "name": "Rock FM",
    "domains": [
@@ -1190,6 +1343,42 @@
       ]
      }
     ]
+   }
+  },
+  {
+   "id": "sermos-galiza",
+   "name": "Sermos Galiza",
+   "domains": [
+    "sermosgaliza.gal"
+   ],
+   "type": "Diario",
+   "scope": "Regional",
+   "region": "Galicia",
+   "founded": 2012,
+   "group": null,
+   "feeds": [
+    "https://www.nosdiario.gal/rss/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q12400319",
+    "languages": [
+     "gallego",
+     "portugués"
+    ],
+    "languages_qids": [
+     "Q9307",
+     "Q5146"
+    ],
+    "kinds": [
+     "periódico"
+    ],
+    "kinds_qids": [
+     "Q11032"
+    ],
+    "founded": 2012,
+    "source": "https://www.wikidata.org/wiki/Q12400319",
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -1250,6 +1439,60 @@
     "founded": 1999,
     "source": "https://www.wikidata.org/wiki/Q6140553",
     "retrieved": "2026-11-21"
+   }
+  },
+  {
+   "id": "the-officer",
+   "name": "The Officer",
+   "domains": [
+    "theofficer.es"
+   ],
+   "type": "Digital",
+   "scope": "Nacional",
+   "founded": 1986,
+   "group": null,
+   "publisher": "MBRAND CONSULTING, S.L.",
+   "owner_source": "https://www.wikidata.org/wiki/Q142258066",
+   "feeds": [
+    "https://theofficer.es/feed/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q142258066",
+    "languages": [
+     "español"
+    ],
+    "languages_qids": [
+     "Q1321"
+    ],
+    "kinds": [
+     "periódico en línea"
+    ],
+    "kinds_qids": [
+     "Q1153191"
+    ],
+    "owners": [
+     "MBRAND CONSULTING, S.L."
+    ],
+    "owners_qids": [
+     "Q142273513"
+    ],
+    "hq": "Madrid",
+    "hq_qid": "Q2807",
+    "founded": 1986,
+    "source": "https://www.wikidata.org/wiki/Q142258066",
+    "retrieved": "2026-12-07",
+    "owner_parents": [
+     {
+      "qid": "Q142273513",
+      "label": "MBRAND CONSULTING, S.L.",
+      "kinds_qids": [
+       "Q6881511"
+      ],
+      "owned_by": [],
+      "owned_by_qids": []
+     }
+    ]
    }
   }
  ]
