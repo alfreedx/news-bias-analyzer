@@ -1,5 +1,5 @@
 # Runtime dependencies (pinned). Update with Dependabot / pip-audit.
-fastapi==0.165.0
+fastapi==0.165.2
 starlette==1.10.0
 uvicorn==0.54.0
 Jinja2==3.1.6
