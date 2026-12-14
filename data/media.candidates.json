@@ -111,6 +111,56 @@
    "id": "axn",
    "name": "AXN",
    "domains": [
+    "axn.es"
+   ],
+   "type": "Televisión",
+   "scope": "Nacional",
+   "founded": null,
+   "group": null,
+   "publisher": "Sony Pictures",
+   "owner_source": "https://www.wikidata.org/wiki/Q2373376",
+   "feeds": [
+    "https://www.axn.es/feed"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q2373376",
+    "kinds": [
+     "canal de televisión"
+    ],
+    "kinds_qids": [
+     "Q2001305"
+    ],
+    "owners": [
+     "Sony Pictures"
+    ],
+    "owners_qids": [
+     "Q822314"
+    ],
+    "source": "https://www.wikidata.org/wiki/Q2373376",
+    "retrieved": "2026-12-14",
+    "owner_parents": [
+     {
+      "qid": "Q822314",
+      "label": "Sony Pictures",
+      "kinds_qids": [
+       "Q658255",
+       "Q1762059"
+      ],
+      "owned_by": [
+       "Sony"
+      ],
+      "owned_by_qids": [
+       "Q41187"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "axn-q16148079",
+   "name": "AXN",
+   "domains": [
     "axn.pt"
    ],
    "type": "Televisión",
@@ -139,7 +189,7 @@
     ],
     "founded": 2004,
     "source": "https://www.wikidata.org/wiki/Q16148079",
-    "retrieved": "2026-11-21",
+    "retrieved": "2026-12-14",
     "owner_parents": [
      {
       "qid": "Q652390",
@@ -791,6 +841,41 @@
    }
   },
   {
+   "id": "la-gaceta",
+   "name": "La Gaceta",
+   "domains": [
+    "lagaceta.es"
+   ],
+   "type": "Digital",
+   "scope": "Nacional",
+   "founded": 1989,
+   "group": null,
+   "feeds": [
+    "https://lagaceta.es/feed/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q3312254",
+    "languages": [
+     "español"
+    ],
+    "languages_qids": [
+     "Q1321"
+    ],
+    "kinds": [
+     "periódico en línea"
+    ],
+    "kinds_qids": [
+     "Q1153191"
+    ],
+    "hq": "Madrid",
+    "hq_qid": "Q2807",
+    "founded": 1989,
+    "source": "https://www.wikidata.org/wiki/Q3312254",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
    "id": "laotra",
    "name": "LaOtra",
    "domains": [
@@ -843,27 +928,27 @@
    }
   },
   {
-   "id": "neox",
-   "name": "Neox",
+   "id": "mega",
+   "name": "Mega",
    "domains": [
-    "neox.atresmedia.com"
+    "mega.atresmedia.com"
    ],
    "type": "Televisión",
    "scope": "Nacional",
-   "founded": 2005,
+   "founded": 2015,
    "group": "planeta",
-   "owner_source": "https://www.wikidata.org/wiki/Q429922",
+   "owner_source": "https://www.wikidata.org/wiki/Q20015592",
    "feeds": [
-    "https://neox.atresmedia.com/rss/347352.xml"
+    "https://mega.atresmedia.com/rss/348017.xml"
    ],
    "evidence": [],
    "facts": {
-    "qid": "Q429922",
+    "qid": "Q20015592",
     "kinds": [
-     "emisora de televisión"
+     "canal de televisión"
     ],
     "kinds_qids": [
-     "Q1616075"
+     "Q2001305"
     ],
     "owners": [
      "Atresmedia"
@@ -873,9 +958,9 @@
     ],
     "hq": "San Sebastián de los Reyes",
     "hq_qid": "Q484717",
-    "founded": 2005,
-    "source": "https://www.wikidata.org/wiki/Q429922",
-    "retrieved": "2026-11-21",
+    "founded": 2015,
+    "source": "https://www.wikidata.org/wiki/Q20015592",
+    "retrieved": "2026-12-14",
     "owner_parents": [
      {
       "qid": "Q3118227",
@@ -891,6 +976,107 @@
       "owned_by_qids": [
        "Q3109084",
        "Q2521786"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "megastar-fm",
+   "name": "MegaStar FM",
+   "domains": [
+    "megastar.fm"
+   ],
+   "type": "Radio",
+   "scope": "Nacional",
+   "founded": 13,
+   "group": null,
+   "publisher": "Ábside Media",
+   "owner_source": "https://www.wikidata.org/wiki/Q26237607",
+   "feeds": [
+    "https://www.megastar.fm/rss/home.xml"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q26237607",
+    "kinds": [
+     "emisora de radio"
+    ],
+    "kinds_qids": [
+     "Q14350"
+    ],
+    "owners": [
+     "Ábside Media"
+    ],
+    "owners_qids": [
+     "Q113005111"
+    ],
+    "founded": 13,
+    "source": "https://www.wikidata.org/wiki/Q26237607",
+    "retrieved": "2026-12-14",
+    "owner_parents": [
+     {
+      "qid": "Q113005111",
+      "label": "Ábside Media",
+      "kinds_qids": [
+       "Q4830453",
+       "Q6881511"
+      ],
+      "owned_by": [
+       "Conferencia Episcopal Española"
+      ],
+      "owned_by_qids": [
+       "Q1518168"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ona-codinenca",
+   "name": "Ona Codinenca",
+   "domains": [
+    "onacodinenca.cat"
+   ],
+   "type": "Radio",
+   "scope": "Nacional",
+   "founded": 2005,
+   "group": null,
+   "publisher": "casa consistorial de San Felíu de Codinas",
+   "owner_source": "https://www.wikidata.org/wiki/Q106226401",
+   "feeds": [
+    "https://onacodinenca.cat/rss.xml"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q106226401",
+    "kinds": [
+     "emisora de radio"
+    ],
+    "kinds_qids": [
+     "Q14350"
+    ],
+    "owners": [
+     "casa consistorial de San Felíu de Codinas"
+    ],
+    "owners_qids": [
+     "Q18003237"
+    ],
+    "founded": 2005,
+    "source": "https://www.wikidata.org/wiki/Q106226401",
+    "retrieved": "2026-12-14",
+    "owner_parents": [
+     {
+      "qid": "Q18003237",
+      "label": "casa consistorial de San Felíu de Codinas",
+      "kinds_qids": [
+       "Q112793351"
+      ],
+      "owned_by": [
+       "Ayuntamiento de San Felíu de Codinas"
+      ],
+      "owned_by_qids": [
+       "Q126482721"
       ]
      }
     ]
@@ -1071,6 +1257,33 @@
    }
   },
   {
+   "id": "radio-maria-espana",
+   "name": "Radio María España",
+   "domains": [
+    "radiomaria.es"
+   ],
+   "type": "Radio",
+   "scope": "Nacional",
+   "founded": 1998,
+   "group": null,
+   "feeds": [
+    "https://radiomaria.es/feed/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q5578192",
+    "kinds": [
+     "emisora de radio"
+    ],
+    "kinds_qids": [
+     "Q14350"
+    ],
+    "founded": 1998,
+    "source": "https://www.wikidata.org/wiki/Q5578192",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
    "id": "radio-sefarad",
    "name": "Radio Sefarad",
    "domains": [
@@ -1143,6 +1356,61 @@
    }
   },
   {
+   "id": "realitat",
+   "name": "realitat*",
+   "domains": [
+    "realitat.cat"
+   ],
+   "type": "Revista",
+   "scope": "Nacional",
+   "founded": 2014,
+   "group": null,
+   "publisher": "Comunistas de Cataluña",
+   "owner_source": "https://www.wikidata.org/wiki/Q141657665",
+   "feeds": [
+    "https://www.realitat.cat/feed/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q141657665",
+    "languages": [
+     "catalán"
+    ],
+    "languages_qids": [
+     "Q7026"
+    ],
+    "kinds": [
+     "revista",
+     "periódico semanal"
+    ],
+    "kinds_qids": [
+     "Q41298",
+     "Q2305295"
+    ],
+    "owners": [
+     "Comunistas de Cataluña"
+    ],
+    "owners_qids": [
+     "Q19833223"
+    ],
+    "founded": 2014,
+    "source": "https://www.wikidata.org/wiki/Q141657665",
+    "retrieved": "2026-12-14",
+    "owner_parents": [
+     {
+      "qid": "Q19833223",
+      "label": "Comunistas de Cataluña",
+      "kinds_qids": [
+       "Q25768329",
+       "Q233591"
+      ],
+      "owned_by": [],
+      "owned_by_qids": []
+     }
+    ]
+   }
+  },
+  {
    "id": "rock-fm",
    "name": "Rock FM",
    "domains": [
@@ -1190,6 +1458,42 @@
       ]
      }
     ]
+   }
+  },
+  {
+   "id": "sermos-galiza",
+   "name": "Sermos Galiza",
+   "domains": [
+    "sermosgaliza.gal"
+   ],
+   "type": "Diario",
+   "scope": "Regional",
+   "region": "Galicia",
+   "founded": 2012,
+   "group": null,
+   "feeds": [
+    "https://www.nosdiario.gal/rss/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q12400319",
+    "languages": [
+     "gallego",
+     "portugués"
+    ],
+    "languages_qids": [
+     "Q9307",
+     "Q5146"
+    ],
+    "kinds": [
+     "periódico"
+    ],
+    "kinds_qids": [
+     "Q11032"
+    ],
+    "founded": 2012,
+    "source": "https://www.wikidata.org/wiki/Q12400319",
+    "retrieved": "2026-12-14"
    }
   },
   {
@@ -1250,6 +1554,113 @@
     "founded": 1999,
     "source": "https://www.wikidata.org/wiki/Q6140553",
     "retrieved": "2026-11-21"
+   }
+  },
+  {
+   "id": "the-officer",
+   "name": "The Officer",
+   "domains": [
+    "theofficer.es"
+   ],
+   "type": "Digital",
+   "scope": "Nacional",
+   "founded": 1986,
+   "group": null,
+   "publisher": "MBRAND CONSULTING, S.L.",
+   "owner_source": "https://www.wikidata.org/wiki/Q142258066",
+   "feeds": [
+    "https://theofficer.es/feed/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q142258066",
+    "languages": [
+     "español"
+    ],
+    "languages_qids": [
+     "Q1321"
+    ],
+    "kinds": [
+     "periódico en línea"
+    ],
+    "kinds_qids": [
+     "Q1153191"
+    ],
+    "owners": [
+     "MBRAND CONSULTING, S.L."
+    ],
+    "owners_qids": [
+     "Q142273513"
+    ],
+    "hq": "Madrid",
+    "hq_qid": "Q2807",
+    "founded": 1986,
+    "source": "https://www.wikidata.org/wiki/Q142258066",
+    "retrieved": "2026-12-14",
+    "owner_parents": [
+     {
+      "qid": "Q142273513",
+      "label": "MBRAND CONSULTING, S.L.",
+      "kinds_qids": [
+       "Q6881511"
+      ],
+      "owned_by": [],
+      "owned_by_qids": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "viva-jerez",
+   "name": "Viva Jerez",
+   "domains": [
+    "vivajerez.es"
+   ],
+   "type": "Diario",
+   "scope": "Nacional",
+   "founded": null,
+   "group": null,
+   "publisher": "Publicaciones del Sur",
+   "owner_source": "https://www.wikidata.org/wiki/Q125389517",
+   "feeds": [
+    "https://www.andaluciainformacion.es/rss/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q125389517",
+    "languages": [
+     "español"
+    ],
+    "languages_qids": [
+     "Q1321"
+    ],
+    "kinds": [
+     "periódico local",
+     "diario"
+    ],
+    "kinds_qids": [
+     "Q1868552",
+     "Q1110794"
+    ],
+    "owners": [
+     "Publicaciones del Sur"
+    ],
+    "owners_qids": [
+     "Q125389569"
+    ],
+    "source": "https://www.wikidata.org/wiki/Q125389517",
+    "retrieved": "2026-12-14",
+    "owner_parents": [
+     {
+      "qid": "Q125389569",
+      "label": "Publicaciones del Sur",
+      "kinds_qids": [
+       "Q2085381"
+      ],
+      "owned_by": [],
+      "owned_by_qids": []
+     }
+    ]
    }
   }
  ]
