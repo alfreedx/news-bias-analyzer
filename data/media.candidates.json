@@ -159,22 +159,22 @@
    }
   },
   {
-   "id": "boletin-oficial-de-la-provincia-de-albacete",
-   "name": "Boletín Oficial de la Provincia de Albacete",
+   "id": "boletin-oficial-de-la-conferencia-episcopal-espanola",
+   "name": "Boletín Oficial de la Conferencia Episcopal Española",
    "domains": [
-    "dipualba.es"
+    "conferenciaepiscopal.es"
    ],
    "type": "Diario",
-   "scope": "Regional",
-   "region": "Castilla-La Mancha",
-   "founded": null,
-   "group": null,
+   "scope": "Nacional",
+   "founded": 1983,
+   "group": "cee",
+   "owner_source": "https://www.wikidata.org/wiki/Q142595722",
    "feeds": [
-    "https://web.dipualba.es/feed/"
+    "https://www.conferenciaepiscopal.es/feed/"
    ],
    "evidence": [],
    "facts": {
-    "qid": "Q28648793",
+    "qid": "Q142595722",
     "languages": [
      "español"
     ],
@@ -187,10 +187,27 @@
     "kinds_qids": [
      "Q2065227"
     ],
-    "hq": "Albacete",
-    "hq_qid": "Q15095",
-    "source": "https://www.wikidata.org/wiki/Q28648793",
-    "retrieved": "2026-11-21"
+    "owners": [
+     "Conferencia Episcopal Española"
+    ],
+    "owners_qids": [
+     "Q1518168"
+    ],
+    "founded": 1983,
+    "source": "https://www.wikidata.org/wiki/Q142595722",
+    "retrieved": "2026-12-28",
+    "owner_parents": [
+     {
+      "qid": "Q1518168",
+      "label": "Conferencia Episcopal Española",
+      "kinds_qids": [
+       "Q637017",
+       "Q1530022"
+      ],
+      "owned_by": [],
+      "owned_by_qids": []
+     }
+    ]
    }
   },
   {
@@ -355,6 +372,46 @@
     ],
     "source": "https://www.wikidata.org/wiki/Q3324575",
     "retrieved": "2026-11-21"
+   }
+  },
+  {
+   "id": "diari-de-vilanova",
+   "name": "Diari de Vilanova",
+   "domains": [
+    "diaridevilanova.cat"
+   ],
+   "type": "Revista",
+   "scope": "Regional",
+   "region": "Cataluña",
+   "founded": 1850,
+   "group": null,
+   "feeds": [
+    "https://www.diaridevilanova.cat/feed/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q5271838",
+    "languages": [
+     "catalán"
+    ],
+    "languages_qids": [
+     "Q7026"
+    ],
+    "kinds": [
+     "revista",
+     "periódico"
+    ],
+    "kinds_qids": [
+     "Q41298",
+     "Q11032"
+    ],
+    "owners": [],
+    "owners_qids": [],
+    "hq": "Villanueva y Geltrú",
+    "hq_qid": "Q15553",
+    "founded": 1850,
+    "source": "https://www.wikidata.org/wiki/Q5271838",
+    "retrieved": "2026-12-28"
    }
   },
   {
@@ -791,6 +848,41 @@
    }
   },
   {
+   "id": "la-gaceta",
+   "name": "La Gaceta",
+   "domains": [
+    "lagaceta.es"
+   ],
+   "type": "Digital",
+   "scope": "Nacional",
+   "founded": 1989,
+   "group": null,
+   "feeds": [
+    "https://lagaceta.es/feed/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q3312254",
+    "languages": [
+     "español"
+    ],
+    "languages_qids": [
+     "Q1321"
+    ],
+    "kinds": [
+     "periódico en línea"
+    ],
+    "kinds_qids": [
+     "Q1153191"
+    ],
+    "hq": "Madrid",
+    "hq_qid": "Q2807",
+    "founded": 1989,
+    "source": "https://www.wikidata.org/wiki/Q3312254",
+    "retrieved": "2026-12-28"
+   }
+  },
+  {
    "id": "laotra",
    "name": "LaOtra",
    "domains": [
@@ -838,6 +930,109 @@
       "owned_by_qids": [
        "Q578788"
       ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "megastar-fm",
+   "name": "MegaStar FM",
+   "domains": [
+    "megastar.fm"
+   ],
+   "type": "Radio",
+   "scope": "Nacional",
+   "founded": 13,
+   "group": null,
+   "publisher": "Ábside Media",
+   "owner_source": "https://www.wikidata.org/wiki/Q26237607",
+   "feeds": [
+    "https://www.megastar.fm/rss/home.xml"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q26237607",
+    "kinds": [
+     "emisora de radio"
+    ],
+    "kinds_qids": [
+     "Q14350"
+    ],
+    "owners": [
+     "Ábside Media"
+    ],
+    "owners_qids": [
+     "Q113005111"
+    ],
+    "founded": 13,
+    "source": "https://www.wikidata.org/wiki/Q26237607",
+    "retrieved": "2026-12-28",
+    "owner_parents": [
+     {
+      "qid": "Q113005111",
+      "label": "Ábside Media",
+      "kinds_qids": [
+       "Q4830453",
+       "Q6881511"
+      ],
+      "owned_by": [
+       "Conferencia Episcopal Española"
+      ],
+      "owned_by_qids": [
+       "Q1518168"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "mundo-cofrade",
+   "name": "Mundo Cofrade",
+   "domains": [
+    "mundocofrade.es"
+   ],
+   "type": "Digital",
+   "scope": "Regional",
+   "region": "Andalucía",
+   "founded": null,
+   "group": null,
+   "publisher": "Francisco Zuasti",
+   "owner_source": "https://www.wikidata.org/wiki/Q142862077",
+   "feeds": [
+    "https://www.mundocofrade.es/rss/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q142862077",
+    "languages": [
+     "español"
+    ],
+    "languages_qids": [
+     "Q1321"
+    ],
+    "kinds": [
+     "sitio web de noticias"
+    ],
+    "kinds_qids": [
+     "Q17232649"
+    ],
+    "owners": [
+     "Francisco Zuasti"
+    ],
+    "owners_qids": [
+     "Q110846773"
+    ],
+    "source": "https://www.wikidata.org/wiki/Q142862077",
+    "retrieved": "2026-12-28",
+    "owner_parents": [
+     {
+      "qid": "Q110846773",
+      "label": "Francisco Zuasti",
+      "kinds_qids": [
+       "Q5"
+      ],
+      "owned_by": [],
+      "owned_by_qids": []
      }
     ]
    }
@@ -894,6 +1089,82 @@
       ]
      }
     ]
+   }
+  },
+  {
+   "id": "ona-codinenca",
+   "name": "Ona Codinenca",
+   "domains": [
+    "onacodinenca.cat"
+   ],
+   "type": "Radio",
+   "scope": "Nacional",
+   "founded": 2005,
+   "group": null,
+   "publisher": "casa consistorial de San Felíu de Codinas",
+   "owner_source": "https://www.wikidata.org/wiki/Q106226401",
+   "feeds": [
+    "https://onacodinenca.cat/rss.xml"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q106226401",
+    "kinds": [
+     "emisora de radio"
+    ],
+    "kinds_qids": [
+     "Q14350"
+    ],
+    "owners": [
+     "casa consistorial de San Felíu de Codinas"
+    ],
+    "owners_qids": [
+     "Q18003237"
+    ],
+    "founded": 2005,
+    "source": "https://www.wikidata.org/wiki/Q106226401",
+    "retrieved": "2026-12-28",
+    "owner_parents": [
+     {
+      "qid": "Q18003237",
+      "label": "casa consistorial de San Felíu de Codinas",
+      "kinds_qids": [
+       "Q112793351"
+      ],
+      "owned_by": [
+       "Ayuntamiento de San Felíu de Codinas"
+      ],
+      "owned_by_qids": [
+       "Q126482721"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "onda-regional-de-murcia",
+   "name": "Onda Regional de Murcia",
+   "domains": [
+    "orm.es"
+   ],
+   "type": "Radio",
+   "scope": "Nacional",
+   "founded": null,
+   "group": null,
+   "feeds": [
+    "https://www.orm.es/rss/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q3352494",
+    "kinds": [
+     "emisora de radio"
+    ],
+    "kinds_qids": [
+     "Q14350"
+    ],
+    "source": "https://www.wikidata.org/wiki/Q3352494",
+    "retrieved": "2026-12-28"
    }
   },
   {
@@ -1193,6 +1464,42 @@
    }
   },
   {
+   "id": "sermos-galiza",
+   "name": "Sermos Galiza",
+   "domains": [
+    "sermosgaliza.gal"
+   ],
+   "type": "Diario",
+   "scope": "Regional",
+   "region": "Galicia",
+   "founded": 2012,
+   "group": null,
+   "feeds": [
+    "https://www.nosdiario.gal/rss/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q12400319",
+    "languages": [
+     "gallego",
+     "portugués"
+    ],
+    "languages_qids": [
+     "Q9307",
+     "Q5146"
+    ],
+    "kinds": [
+     "periódico"
+    ],
+    "kinds_qids": [
+     "Q11032"
+    ],
+    "founded": 2012,
+    "source": "https://www.wikidata.org/wiki/Q12400319",
+    "retrieved": "2026-12-28"
+   }
+  },
+  {
    "id": "telelugo",
    "name": "Telelugo",
    "domains": [
@@ -1250,6 +1557,60 @@
     "founded": 1999,
     "source": "https://www.wikidata.org/wiki/Q6140553",
     "retrieved": "2026-11-21"
+   }
+  },
+  {
+   "id": "the-officer",
+   "name": "The Officer",
+   "domains": [
+    "theofficer.es"
+   ],
+   "type": "Digital",
+   "scope": "Nacional",
+   "founded": 1986,
+   "group": null,
+   "publisher": "MBRAND CONSULTING, S.L.",
+   "owner_source": "https://www.wikidata.org/wiki/Q142258066",
+   "feeds": [
+    "https://theofficer.es/feed/"
+   ],
+   "evidence": [],
+   "facts": {
+    "qid": "Q142258066",
+    "languages": [
+     "español"
+    ],
+    "languages_qids": [
+     "Q1321"
+    ],
+    "kinds": [
+     "periódico en línea"
+    ],
+    "kinds_qids": [
+     "Q1153191"
+    ],
+    "owners": [
+     "MBRAND CONSULTING, S.L."
+    ],
+    "owners_qids": [
+     "Q142273513"
+    ],
+    "hq": "Madrid",
+    "hq_qid": "Q2807",
+    "founded": 1986,
+    "source": "https://www.wikidata.org/wiki/Q142258066",
+    "retrieved": "2026-12-28",
+    "owner_parents": [
+     {
+      "qid": "Q142273513",
+      "label": "MBRAND CONSULTING, S.L.",
+      "kinds_qids": [
+       "Q6881511"
+      ],
+      "owned_by": [],
+      "owned_by_qids": []
+     }
+    ]
    }
   }
  ]
